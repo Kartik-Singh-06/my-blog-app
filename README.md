@@ -37,8 +37,8 @@ app/
 ```
 
 ## 🔗 Live Demo & Repo
-**Deployed App**: []()  
-**GitHub Repo**: []()
+**Deployed App**: [https://my-blog-app-beta-ruby.vercel.app/](https://my-blog-app-beta-ruby.vercel.app/)  
+**GitHub Repo**: [https://github.com/Kartik-Singh-06/my-blog-app.git](https://github.com/Kartik-Singh-06/my-blog-app.git)
 
 ## 🚀 Quick Start
 
